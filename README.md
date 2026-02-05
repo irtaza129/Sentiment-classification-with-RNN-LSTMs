@@ -6,7 +6,7 @@ This notebook demonstrates how to build a **sentiment analysis model** using **R
 
 ## Dataset
 
-We use the **IMDB dataset** available in `tensorflow.keras.datasets.imdb`. Key points:
+I use the **IMDB dataset** available in `tensorflow.keras.datasets.imdb`. Key points:
 
 - Only the top **30,000 most frequent words** are used (`num_words=30000`)
 - Reviews are **padded to a maximum length of 100 words** for uniform input
@@ -123,12 +123,7 @@ print('Test accuracy:', acc)
 
 ---
 
-## Requirements
-```bash
-pip install tensorflow numpy
-```
 
----
 
 ## License
 
